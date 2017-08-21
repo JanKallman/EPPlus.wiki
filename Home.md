@@ -1,0 +1,16 @@
+# Welcome to the EPPlus wiki!
+
+## Documentation
+We will update this wiki in the coming weeks.
+The best way to learn how to use this library is to download the sample project and step through the samples.
+There is also an Sandcastle-build helpfile generated from the xml-comment file. The helpfile is incomplete (I still have a lot of commenting to do), but it can be helpful to explore the classes.
+
+## Problem or a Question?  Try the FAQ
+
+## So where are we heading?... Roadmap
+
+## Formula calculation
+* Overview
+* Supported functions
+
+
