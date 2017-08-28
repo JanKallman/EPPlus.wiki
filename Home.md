@@ -10,7 +10,7 @@ There is also an Sandcastle-build helpfile generated from the xml-comment file. 
 ## So where are we heading?... Roadmap
 
 ## Formula calculation
-* [Overview](Formula Calculation)
-* [Supported functions](Supported Functions)
+* [Overview](Formula-Calculation)
+* [Supported functions](Supported-Functions)
 
 
