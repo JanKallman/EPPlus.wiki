@@ -5,10 +5,11 @@ We will update this wiki in the coming weeks.
 The best way to learn how to use this library is to download the sample project and step through the samples.
 There is also an Sandcastle-build helpfile generated from the xml-comment file. The helpfile is incomplete (I still have a lot of commenting to do), but it can be helpful to explore the classes.
 
-## Problem or a Question?  Try the FAQ
+## (Getting Started with EPPlus)(Getting-Started)
 
-## So where are we heading?... Roadmap
+## Problem or a Question?  Try the [FAQ](FAQ)
 
+## So where are we heading?... [Roadmap](Roadmap)
 ## Formula calculation
 * [Overview](Formula-Calculation)
 * [Supported functions](Supported-Functions)
