@@ -51,6 +51,10 @@ EPPlus can also work with workbooks as streams. This can be useful when reading 
 
 ## Adding a comment
 
+## Conditional formatting
+
+## Data validation
+
 ## Shapes, Pictures and Charts
 
 ## Tables
@@ -58,4 +62,6 @@ EPPlus can also work with workbooks as streams. This can be useful when reading 
 ## Pivot Tables
 
 ## The Sample Project
+
+## VBA
 ... Work in progress ...
