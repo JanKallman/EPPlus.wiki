@@ -5,6 +5,11 @@ In most cases you probably have some data that you want to move to an Excel spre
 So how do I start?
 ## ExcelPackage
 The first thing you do is to create an instance to the ExcelPackage class. 
+First thing to do is to add a using directive to OfficeOpenXml namespace in the top of your file. This is the top namespace in EPPlus;
+
+`using OfficeOpenXml;`
+
+You can now reference the Excelpackage class directly for your class.
 The ExcelPackage class has few different constructors depending on what you want to do...
 ```C#
         //Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
@@ -34,15 +39,23 @@ You can also specify a workbook directly in the constructor.
            p.Save();
         }
 ```
-EPPlus can also work with workbooks as streams...
-```C#
+EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. You can also pass a password to the constructor, if the workbook is encrypted.
 
-        var fi=new FileInfo(@"c:\workbooks\myworkbook.xlsx")
-	using (var p = new ExcelPackage(fi))
-        {
-           p.Save();
-        }
-```
+## Reading and Writing Data
 
+## Addressing a worksheet
 
+## Formatting and styling 
+
+## Working with formulas
+
+## Adding a comment
+
+## Shapes, Pictures and Charts
+
+## Tables
+
+## Pivot Tables
+
+## The Sample Project
 ... Work in progress ...
