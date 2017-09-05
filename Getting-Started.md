@@ -5,7 +5,7 @@ In most cases you probably have some data that you want to move to an Excel spre
 So how do I start?
 ## ExcelPackage
 The first thing you do is to create an instance to the ExcelPackage class. 
-First thing to do is to add a using directive to OfficeOpenXml namespace in the top of your file. This is the top namespace in EPPlus;
+To do that you first need to add a using directive to OfficeOpenXml namespace in the top of your file. This is the top namespace in EPPlus;
 
 `using OfficeOpenXml;`
 
@@ -42,6 +42,14 @@ You can also specify a workbook directly in the constructor.
 EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. You can also pass a password to the constructor, if the workbook is encrypted.
 
 ## Reading and Writing Data
+You can read and write data from your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown in the samples above. There are also a few other ways to access the data...
+
+**On a from the cell property you can access these methods to read data from various sources:**
+* `LoadFromText`- Read a csv test file.
+* `LoadFromDataReader` - Reads from a DataReader
+* `LoadFromDataTable` - Reads from a DatatTable
+* `LoadFromCollection` - Reads from an IEnumerable using reflection.
+* `LoadFromArrays` - Read arrays
 
 ## Addressing a worksheet
 
