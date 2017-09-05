@@ -46,8 +46,8 @@ You can read and write data from your spreadsheet in a few different ways. The m
 
 **On a from the cell property you can access these methods to read data from various sources:**
 * `LoadFromText`- Read a csv test file.
-* `LoadFromDataReader` - Loads data from DataReader
-* `LoadFromDataTable` - Loads data from DatatTable
+* `LoadFromDataReader` - Loads data from a DataReader
+* `LoadFromDataTable` - Loads data from a DatatTable
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
@@ -55,11 +55,18 @@ You can read and write data from your spreadsheet in a few different ways. The m
 
 **You can also use the GetValue and SetValue methods directly on the worksheet object.
 (This will give a little bit better performance than reading the range):**
-* `GetValue`
-* `SetValue`
+* `GetValue<T>` - Gets a value of a single cell, with the option to specify a datatype
+* `SetValue` - Sets a value of a single cell
 
-All of these methods are demonstrated in the sample project.
+Most of these methods are demonstrated in the sample project.
 ## Addressing a worksheet
+Cell addressing in EPPlus works pretty much as it works in Excel. Addressing cells is made in the indexer of the ExcelWorksheet.Cells property (the ExcelRange class).
+
+Here´s a few examples of how you can address ranges.
+
+`ws.Cells["B1"]="This is cell B1"; // Sets the value of Cell B1`
+
+`ws.Cells[1, 2]="This is cell B1"; // Also sets the value of Cell B1`
 
 ## Formatting and styling 
 
