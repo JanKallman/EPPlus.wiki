@@ -51,7 +51,7 @@ You can read and write data from your spreadsheet in a few different ways. The m
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
-* `Value` - Get or sets the value of the range.
+* `Value` - Gets or sets the value of the range.
 
 **You can also use the GetValue and SetValue methods directly on the worksheet object.
 (This will give a little bit better performance than reading the range):**
