@@ -46,11 +46,19 @@ You can read and write data from your spreadsheet in a few different ways. The m
 
 **On a from the cell property you can access these methods to read data from various sources:**
 * `LoadFromText`- Read a csv test file.
-* `LoadFromDataReader` - Reads from a DataReader
-* `LoadFromDataTable` - Reads from a DatatTable
-* `LoadFromCollection` - Reads from an IEnumerable using reflection.
-* `LoadFromArrays` - Read arrays
+* `LoadFromDataReader` - Loads data from DataReader
+* `LoadFromDataTable` - Loads data from DatatTable
+* `LoadFromCollection` - Loads data from an IEnumerable using reflection.
+* `LoadFromArrays` - Loads data from arrays
+* `GetValue<T>` - Gets a value, with the option to specify a datatype
+* `Value` - Get or sets the value of the range.
 
+**You can also use the GetValue and SetValue methods directly on the worksheet object.
+(This will give a little bit better performance than reading the range):**
+* `GetValue`
+* `SetValue`
+
+All of these methods are demonstrated in the sample project.
 ## Addressing a worksheet
 
 ## Formatting and styling 
