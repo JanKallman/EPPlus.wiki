@@ -76,10 +76,10 @@ Here´s a few examples of how you can address ranges.
 
 ## Conditional formatting
 Some examples (more extensive examples are available in the sample project):
-´´´C#
+```C#
 // -------------------------------------------------------------------
-        // TwoColorScale Conditional Formatting example
-        // -------------------------------------------------------------------
+// TwoColorScale Conditional Formatting example
+// -------------------------------------------------------------------
         ExcelAddress cfAddress1 = new ExcelAddress("A2:A10");
         var cfRule1 = worksheet.ConditionalFormatting.AddTwoColorScale(cfAddress1);
 
@@ -91,7 +91,7 @@ Some examples (more extensive examples are available in the sample project):
         cfRule1.HighValue.Formula = "IF($G$1=\"A</x:&'cfRule>\",1,5)";
         cfRule1.StopIfTrue = true;
         cfRule1.Style.Font.Bold = true;
-´´´
+```
 
 ## Data validation
 Some examples:
