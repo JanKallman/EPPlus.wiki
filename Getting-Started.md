@@ -77,7 +77,72 @@ Here´s a few examples of how you can address ranges.
 ## Conditional formatting
 
 ## Data validation
+Some examples:
+```C#
+private static void AddIntegerValidation(ExcelPackage package)
+{
+    var sheet = package.Workbook.Worksheets.Add("integer");
+    // add a validation and set values
+    var validation = sheet.DataValidations.AddIntegerValidation("A1:A2");
+    // Alternatively:
+    //var validation = sheet.Cells["A1:A2"].DataValidation.AddIntegerDataValidation();
+    validation.ErrorStyle = ExcelDataValidationWarningStyle.stop;
+    validation.PromptTitle = "Enter a integer value here";
+    validation.Prompt = "Value should be between 1 and 5";
+    validation.ShowInputMessage = true;
+    validation.ErrorTitle = "An invalid value was entered";
+    validation.Error = "Value must be between 1 and 5";
+    validation.ShowErrorMessage = true;
+    validation.Operator = ExcelDataValidationOperator.between;
+    validation.Formula.Value = 1;
+    validation.Formula2.Value = 5;
 
+    Console.WriteLine("Added sheet for integer validation");
+}
+```
+```C#
+private static void AddListValidationFormula(ExcelPackage package)
+{
+    var sheet = package.Workbook.Worksheets.Add("list formula");
+    sheet.Cells["B1"].Style.Font.Bold = true;
+    sheet.Cells["B1"].Value = "Source values";
+    sheet.Cells["B2"].Value = 1;
+    sheet.Cells["B3"].Value = 2;
+    sheet.Cells["B4"].Value = 3;
+            
+    // add a validation and set values
+    var validation = sheet.DataValidations.AddListValidation("A1");
+    // Alternatively:
+    // var validation = sheet.Cells["A1"].DataValidation.AddListDataValidation();
+    validation.ShowErrorMessage = true;
+    validation.ErrorStyle = ExcelDataValidationWarningStyle.warning;
+    validation.ErrorTitle = "An invalid value was entered";
+    validation.Error = "Select a value from the list";
+    validation.Formula.ExcelFormula = "B2:B4";
+
+    Console.WriteLine("Added sheet for list validation with formula");
+            
+}
+```
+```C#
+private static void AddListValidationValues(ExcelPackage package)
+{
+    var sheet = package.Workbook.Worksheets.Add("list values");
+
+    // add a validation and set values
+    var validation = sheet.DataValidations.AddListValidation("A1");
+    validation.ShowErrorMessage = true;
+    validation.ErrorStyle = ExcelDataValidationWarningStyle.warning;
+    validation.ErrorTitle = "An invalid value was entered";
+    validation.Error = "Select a value from the list";
+    for (var i = 1; i <= 5; i++)
+    {
+        validation.Formula.Values.Add(i.ToString());
+    }
+    Console.WriteLine("Added sheet for list validation with values");
+
+}
+```
 ## Shapes, Pictures and Charts
 
 ## Tables
