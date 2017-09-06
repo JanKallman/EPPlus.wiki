@@ -14,7 +14,7 @@ Every function in Epplus must inherit the abstract _OfficeOpenXml.FormulaParsing
         }
     }
 ```
-Epplus will execute this function and send in the arguments to the function via the parameter arguments. The parameter _context _contains some useful information, one example is _context.Scopes.Current.Address_ which gives you the address of the current cell.
+Epplus will execute this function and send in the arguments to the function via the parameter _arguments_. The parameter _context_ contains some useful information, one example is _context.Scopes.Current.Address_ which gives you the address of the current cell.
 
 _ValidateArguments_, _ArgToDecimal_ and _CreateResult_ are examples of helper methods that you will find in the ExcelFunction class.
 
