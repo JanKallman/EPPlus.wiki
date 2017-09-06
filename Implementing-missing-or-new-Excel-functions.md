@@ -34,7 +34,7 @@ using (var package = new ExcelPackage()
     package.Workbook.FormulaParserManager.AddOrReplaceFunction("cos", new Cos());
 }
 ```
-If you have created many functions you can bundle them together into a module by inheriting the xxx class:
+If you have created many functions you can bundle them together into a module by inheriting the _OfficeOpenXml.FormulaParsing.Excel.Functions.FunctionsModule_ class:
 ```C#
 class MyFunctionModule : FunctionsModule
 {
