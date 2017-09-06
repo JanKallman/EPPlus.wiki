@@ -19,7 +19,7 @@ Epplus will execute this function and send in the arguments to the function via 
 _ValidateArguments_, _ArgToDecimal_ and _CreateResult_ are examples of helper methods that you will find in the ExcelFunction class.
 
 ## Add a new function to EPPlus code base
-New functions should be added to the namespace hierarchy under _OfficeOpenXml.FormulaParsing.Excel.Functions_. When this is done you need to register the new function in the constructur of the _OfficeOpenXml.FormulaParsing.Excel.Functions.BuildInFunctions_ class.
+New functions should be added to the namespace hierarchy under _OfficeOpenXml.FormulaParsing.Excel.Functions_. When this is done you need to register the new function in the constructor of the _OfficeOpenXml.FormulaParsing.Excel.Functions.BuildInFunctions_ class.
 
 ```C#
 Functions["cos"] = new Cos();
