@@ -24,4 +24,4 @@ New functions should be added to the namespace hierarchy under _OfficeOpenXml.Fo
 ```C#
 Functions["cos"] = new Cos();
 ```
-If you want to commit new functions to the EPPlus project you must also write unit tests for the added function/functions. These tests are located in the _EPPlusTest _project, see namespace _EPPlusTest.Excel.Functions_. _**Contributions/Pull requests without test coverage will not be accepted.**_
+If you want to commit new functions to the EPPlus project you must also write unit tests for the added function/functions. These tests are located in the _EPPlusTest_ project, see namespace _EPPlusTest.Excel.Functions_. _**Contributions/Pull requests without test coverage will not be accepted.**_
