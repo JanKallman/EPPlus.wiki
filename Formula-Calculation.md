@@ -41,4 +41,4 @@ By default EPPlus will throw an exception when it detects a circular reference. 
 Known issues
 The following features of Excel are currently not supported by EPPlus when it comes to Formula caluclation: Array Formulas, the Intersect operator, references to external workbooks.
 
-We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - Supported functions. You can also [add your own implementation](Implementing missing or new Excel functions) of functions in runtime, see the Samples project (available in the downloads section).
+We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - Supported functions. You can also [[add your own implementation]|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in the downloads section).
