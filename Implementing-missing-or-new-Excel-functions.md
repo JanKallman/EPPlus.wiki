@@ -16,7 +16,7 @@ Every function in Epplus must inherit the abstract _OfficeOpenXml.FormulaParsing
 ```
 Epplus will execute this function and send in the arguments to the function via the parameter arguments. The parameter _context _contains some useful information, one example is _context.Scopes.Current.Address_ which gives you the address of the current cell.
 
-_ValidateArguments_, _ArgToDecimal_and _CreateResult_are examples of helper methods that you will find in the ExcelFunction class.
+_ValidateArguments_, _ArgToDecimal_ and _CreateResult_ are examples of helper methods that you will find in the ExcelFunction class.
 
 ## Add a new function to EPPlus code base
 New functions should be added to the namespace hierarchy under _OfficeOpenXml.FormulaParsing.Excel.Functions_. When this is done you need to register the new function in the constructur of the _OfficeOpenXml.FormulaParsing.Excel.Functions.BuildInFunctions_ class.
@@ -24,3 +24,4 @@ New functions should be added to the namespace hierarchy under _OfficeOpenXml.Fo
 ```C#
 Functions["cos"] = new Cos();
 ```
+If you want to commit new functions to the EPPlus project you must also write unit tests for the added function/functions. These tests are located in the _EPPlusTest _project, see namespace _EPPlusTest.Excel.Functions_. _**Contributions/Pull requests without test coverage will not be accepted.**_
