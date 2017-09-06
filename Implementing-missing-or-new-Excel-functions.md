@@ -27,7 +27,7 @@ Functions["cos"] = new Cos();
 If you want to commit new functions to the EPPlus project you must also write unit tests for the added function/functions. These tests are located in the _EPPlusTest_ project, see namespace _EPPlusTest.Excel.Functions_. _**Contributions/Pull requests without test coverage will not be accepted.**_
 
 ## Add a new function in runtime
-If you don't want to add your function to EPPlus code to your ExcelPackage instance in runtime.
+If you don't want to add your function to EPPlus code, you can add it to your ExcelPackage instance in runtime.
 ```C#
 using (var package = new ExcelPackage()
 {
