@@ -78,6 +78,7 @@ Here´s a few examples of how you can address ranges.
 
 ## Data validation
 Some examples:
+The following code adds a data validation to a range that only allows integer values.
 ```C#
 private static void AddIntegerValidation(ExcelPackage package)
 {
@@ -96,11 +97,10 @@ private static void AddIntegerValidation(ExcelPackage package)
     validation.Operator = ExcelDataValidationOperator.between;
     validation.Formula.Value = 1;
     validation.Formula2.Value = 5;
-
-    Console.WriteLine("Added sheet for integer validation");
 }
 ```
 ```C#
+The following code adds a dropdown list of valid options based on an Excel range.
 private static void AddListValidationFormula(ExcelPackage package)
 {
     var sheet = package.Workbook.Worksheets.Add("list formula");
@@ -119,12 +119,11 @@ private static void AddListValidationFormula(ExcelPackage package)
     validation.ErrorTitle = "An invalid value was entered";
     validation.Error = "Select a value from the list";
     validation.Formula.ExcelFormula = "B2:B4";
-
-    Console.WriteLine("Added sheet for list validation with formula");
             
 }
 ```
 ```C#
+The following code adds a dropdown list of valid options based on a set of values. Note that this option is only for a small amount of values, since Excel has a built in limitation on the length of the field containing the values. If you want to create a data validation with a larger number of options, reference a formula instead as demonstrated above.
 private static void AddListValidationValues(ExcelPackage package)
 {
     var sheet = package.Workbook.Worksheets.Add("list values");
