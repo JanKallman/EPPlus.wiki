@@ -63,13 +63,38 @@ Most of these methods are demonstrated in the sample project.
 Cell addressing in EPPlus works pretty much as it works in Excel. Addressing cells is made in the indexer of the ExcelWorksheet.Cells property (the ExcelRange class).
 
 Here´s a few examples of how you can address ranges.
+```C#
+ws.Cells["B1"].Value = "This is cell B1"; // Sets the value of Cell B1
+ws.Cells[1, 2].Value = "This is cell B1"; // Also sets the value of Cell B1
 
-`ws.Cells["B1"]="This is cell B1"; // Sets the value of Cell B1`
+worksheet.Cells["A1:B3"].Style.NumberFormat.Format = "#,##0"; //Sets the numberformat for a range
+worksheet.Cells[1,1,3,2].Style.NumberFormat.Format = "#,##0"; //Same as above,A1:B3
 
-`ws.Cells[1, 2]="This is cell B1"; // Also sets the value of Cell B1`
+worksheet.Cells["A1:B3,D1:E57"].Style.NumberFormat.Format = "#,##0"; //Sets the numberformat for a range containing two addresses.
+worksheet.Cells["A:B"].Style.Font.Bold = true; //Sets font-bold to true for column A & B
+worksheet.Cells["1:1,A:A,C3"].Style.Font.Bold = true; //Sets font-bold to true for row 1,column A and cell C3
+worksheet.Cells["A:XFD"].Style.Font.Name = "Arial"; //Sets font to Arial for all cells in a worksheet.
+worksheet.Cells.Style.Font.Name = "Arial"; //This is equal to the above.
 
+```
 ## Formatting and styling 
-To see the some real code showing cell access and styling, have a look at sample 1 [here](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs#L48)
+Cell styling is accessed by the Style property. You can easily style your spreadsheets by using the indexer of the Cells property decribed above.
+Lets say you want to set the numberformat of a range...
+
+`worksheet.Cells["C2:C5"].Style.Numberformat.Format = "#,##0";`
+
+...or you want to set the header row to bold and dark background and white font...
+```C#
+using (var range = worksheet.Cells[1, 1, 1, 5])  //Address "A1:A5"
+{
+    range.Style.Font.Bold = true;
+    range.Style.Fill.PatternType = ExcelFillStyle.Solid;
+    range.Style.Fill.BackgroundColor.SetColor(Color.DarkBlue);
+    range.Style.Font.Color.SetColor(Color.White);
+}
+```
+
+To see the some real code showing cell access and styling, have a look at sample 1 [here](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs)
 
 ## Working with formulas
 
