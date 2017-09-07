@@ -69,7 +69,7 @@ Here´s a few examples of how you can address ranges.
 `ws.Cells[1, 2]="This is cell B1"; // Also sets the value of Cell B1`
 
 ## Formatting and styling 
-To see the some real code showing cell access and styling, have a look at sample 1 [here](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs)
+To see the some real code showing cell access and styling, have a look at sample 1 [here](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs#48)
 
 ## Working with formulas
 
