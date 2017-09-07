@@ -194,6 +194,8 @@ private static void AddListValidationValues(ExcelPackage package)
 
 ## Pivot Tables
 
+## Encrypting your workbook
+
 ## The Sample Project
 
 ## VBA
