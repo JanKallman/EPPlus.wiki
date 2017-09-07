@@ -95,7 +95,7 @@ Some examples (more extensive examples are available in the sample project):
 
 ## Data validation
 Some examples:
-The following code adds a data validation to a range that only allows integer values.
+The following code adds a data validation to a range that only allows integer values between 1 and 5.
 ```C#
 private static void AddIntegerValidation(ExcelPackage package)
 {
