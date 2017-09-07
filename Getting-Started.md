@@ -50,6 +50,9 @@ You can read and write data from your spreadsheet in a few different ways. The m
 * `LoadFromDataTable` - Loads data from a DatatTable
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
+
+To see some of these metods in action, have a look at [Sample 9](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample9.cs) and [Sample 13](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample13.cs)
+
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
 * `Value` - Gets or sets the value of the range.
 
