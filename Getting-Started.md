@@ -3,7 +3,7 @@
 ## So how do I start?
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
-But before we get started, here's something tokeep in mind when you work with EPPlus:  
+But before we get started, here's something to keep in mind when you work with EPPlus:  
 Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
 This is the way OOXML is stored and is then translated too your culture when the workbook is opened in Excel.
 
