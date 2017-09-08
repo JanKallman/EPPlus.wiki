@@ -1,8 +1,21 @@
 
 # ... Work in progress ...
+## So how do I start?
+In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
-In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart. 
-So how do I start?
+But before we get started, here's something tokeep in mind when you work with EPPlus:  
+Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
+This is the way OOXML is stored and is then translated too your culture when the workbook is opened in Excel.
+
+Addresses are separated by a comma (,).  
+Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
+
+Numberformats use dot for decimal (.) and comma (,) for thousand separator.  
+Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
+
+Formulas use comma (,) to separate parameters.  
+Example `worksheet.Cells["C11"].Formula="SUBTOTAL(9,\"C1:C10\")";`.
+
 ## ExcelPackage
 The first thing you do is to create an instance to the ExcelPackage class. 
 To do that you first need to add a using directive to OfficeOpenXml namespace in the top of your file. This is the top namespace in EPPlus;
@@ -63,8 +76,7 @@ To see some of these metods in action, have a look at [Sample 9](https://github.
 
 Most of these methods are demonstrated in the sample project.
 ## Addressing a worksheet
-Cell addressing in EPPlus works pretty much as it works in Excel. Addressing cells is made in the indexer of the ExcelWorksheet.Cells property (the ExcelRange class).
-
+Cell addressing in EPPlus works pretty much as it works in Excel. Addressing cells is made in the indexer of the ExcelWorksheet.Cells property (the ExcelRange class). 
 Here´s a few examples of how you can address ranges.
 ```C#
 ws.Cells["B1"].Value = "This is cell B1"; // Sets the value of Cell B1
