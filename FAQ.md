@@ -21,7 +21,7 @@
 * Worksheet protection 
 * Tables (build in styles) 
 * Enumeration of the cells collection. This makes it possible to use Linq-queries. 
-* Formula calculation (No support for calculating Array formulas). See supported functions here...
+* Formula calculation (No support for calculating Array formulas). See supported functions [here](Supported-Functions)...
 * Create Array formulas
 * Pivot tables 
 * Data validation 
@@ -37,7 +37,7 @@
 * Win/Loss
 * Themes 
 * Chart & Macro worksheets 
- * Form & ActiveX controls
+* Form & ActiveX controls
 ## How do I install this library
 Easiest way is to use Nuget, eather from Visual studio or from the console. 
 Optionally you can download it from here or any older version from [http://epplus.codeplex.com/releases](epplus.codeplex.com).Unzip the package and copy the EPPlus.dll to a directory of your choice, then simply add a reference to it in your project.
