@@ -33,6 +33,8 @@
 * Charts Radar-, Stock- and Surface charts. 
 * Embedded Objects
 * Handling of External links (you can reference an external workbook using formulas) 
+* Slice / Timeline
+* Win/Loss
 * Themes 
 * Chart & Macro worksheets 
  * Form & ActiveX controls
