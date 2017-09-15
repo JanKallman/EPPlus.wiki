@@ -21,7 +21,8 @@
 * Worksheet protection 
 * Tables (build in styles) 
 * Enumeration of the cells collection. This makes it possible to use Linq-queries. 
-* Formula calculation (No support for calculating Array formulas). See supported functions [here](Supported-Functions)...
+* Formula calculation (No support for calculating Array formulas). 
+  See supported functions [here](Supported-Functions)...
 * Create Array formulas
 * Pivot tables 
 * Data validation 
