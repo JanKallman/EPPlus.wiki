@@ -42,4 +42,4 @@ Note that the AddChart method will return a different chart class depending on w
 * ExcelScatterChart
 * ExcelSurfaceChart
 
-For more details have a look at [Sample 6](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs)
+For more details have a look at [Sample 6](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs) and [Sample 9](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample9.cs)
