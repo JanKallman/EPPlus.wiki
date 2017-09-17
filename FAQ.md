@@ -1,5 +1,5 @@
 ## What are the requirements for this library? 
-.Net Framwork 3.5 or higher. EPPlus 4.5 will support .Net Core 2.0 as well.
+.Net Framwork 3.5 or higher. EPPlus 4.5 will supports .Net Core 2.0 as well.
 ## What features are supported in version 4.1
 * Cell access using ranges (values, formulas, Formula R1C1 format...) 
 * Cell styling (Numberformat, Font, Fill, Border, Alignments and more) 
