@@ -11,8 +11,8 @@
 * [Shapes, Pictures and Charts](Shapes,-Pictures-and-Charts)
 * [Tables](Tables)
 * [Pivot tables and pivot charts](Pivot-Tables)
-* [Encrypt and Protect your workbook]
-* [VBA][VBA]
+* [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
+* [VBA](VBA)
 * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 ## [Roadmap](Roadmap)
 ## [Supported Functions](Supported-Functions)
