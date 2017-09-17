@@ -13,9 +13,9 @@ using (var range = worksheet.Cells[1, 1, 1, 5])  //Address "A1:A5"
     range.Style.Font.Color.SetColor(Color.White);
 }
 ```
-To see the some real code showing cell access and styling, have a look at [sample 6](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs)
+To see the some real code showing cell access and styling look into the sample project, for example [sample 6](/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs)
 
-You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [sample 6](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs)...
+You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [sample 6](/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs)...
 ```C#      
             //Add a HyperLink to the statistics sheet. 
             var namedStyle = pck.Workbook.Styles.CreateNamedStyle("HyperLink");  
