@@ -1,0 +1,2 @@
+The sample project is available as a download with each version. No versions are available at Github at this moment, but version 4.1 can be downloaded from [Codeplex](http://epplus.codeplex.com/releases/view/625020).  
+Version 4.5 beta will be available here shortly. You can of course clone this repository to get the latest code.
