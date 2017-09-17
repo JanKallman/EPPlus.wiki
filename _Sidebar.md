@@ -3,6 +3,7 @@
 * [Getting Started](Getting-Started)
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
+* [Formatting and styling](Formatting-and-styling)
 * [Formula Calculation](Formula-Calculation)
 * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 ## [Roadmap](Roadmap)
