@@ -1,0 +1,3 @@
+...Work in Progress...  
+PivotTables can be created via the PivotTables property in the ExcelWorksheet class. Pivot charts are added as nomal charts via the AddChart method in the Drawings Collection as descibed earlier. The pivottable is added as argument tree of this method.  
+See [Sample 12](/JanKallman/EPPlus/blob/master/SampleApp/Sample12.cs).
