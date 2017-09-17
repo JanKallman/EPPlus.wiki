@@ -7,7 +7,7 @@ You can read and write data from your spreadsheet in a few different ways. The m
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
 
-You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at [Sample 9](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample9.cs) and [Sample 13](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample13.cs)
+You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at [Sample 9](/JanKallman/EPPlus/blob/master/SampleApp/Sample9.cs) and [Sample 13](/JanKallman/EPPlus/blob/master/SampleApp/Sample13.cs)
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
 * `Value` - Gets or sets the value of the range.
