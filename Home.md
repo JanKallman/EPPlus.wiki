@@ -14,4 +14,6 @@ There is also an Sandcastle-build helpfile generated from the xml-comment file. 
 * [Overview](Formula-Calculation)
 * [Supported functions](Supported-Functions)
 
+## For older issues / discussions and downloads, visit the [Codeplex project site](https://epplus.codeplex.com)
+
 
