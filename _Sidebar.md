@@ -1,6 +1,7 @@
 ## [Home](Home)
 ## Tutorial
 * [Getting Started](Getting-Started)
+* [The Sample Project](The-Sample-Project)
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Formatting and styling](Formatting-and-styling)
