@@ -7,6 +7,7 @@
 * [Conditional formatting](Conditional-formatting)
 * [Data validation](Data-validation)
 * [Formula Calculation](Formula-Calculation)
+* [Shapes, Pictures and Charts](Shapes,-Pictures-and-Charts)
 * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 ## [Roadmap](Roadmap)
 ## [Supported Functions](Supported-Functions)
