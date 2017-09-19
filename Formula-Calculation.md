@@ -15,9 +15,9 @@ using(var package = new ExcelPackage(new FileInfo(@"c:\temp\tmp.xlsx")))
 }
 ```
 ### Some common mistakes
-Don't use localized function names. Only english names (such as SUM, IF, VLOOKUP, etc) are supported. 
-Don't use semicolon as a separator between function arguments. Only comma is supported. 
-Don't add the leading = sign in your formula. "=SUM(A1:A2)" is wrong, "SUM(A1:A2)" is correct.
+- Don't use localized function names. Only english names (such as SUM, IF, VLOOKUP, etc) are supported. 
+- Don't use semicolon as a separator between function arguments. Only comma is supported. 
+- Don't add the leading = sign in your formula. "=SUM(A1:A2)" is wrong, "SUM(A1:A2)" is correct.
 ### Trouble shooting/Logging
 If the formula calculation fails the calculated cells might contain excel errors (#VALUE, #NAME, etc) instead of the expected results. You can attach a logger to the formula parser before you call the Calculate() method - the logfile might be helpful to analyze the error/errors.
 
