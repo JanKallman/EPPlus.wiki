@@ -29,7 +29,7 @@ The ExcelPackage class has few different constructors depending on what you want
            //A workbook must have at least on cell, so lets add one... 
            var ws=p.Workbook.Worksheets.Add("MySheet");
            //To set values in the spreadsheet use the Cells indexer.
-           ws.Cells["A1"]="This is cell A1";
+           ws.Cells["A1"].Value = "This is cell A1";
            //Save the new workbook. We haven't specified the filename so use the Save as method.
            p.SaveAs(new FileInfo(@"c:\workbooks\myworkbook.xlsx"));
         }
