@@ -20,7 +20,7 @@ A VBA project is created by the `CreateVBAProject()` method of the ExcelWorkbook
             pck.SaveAs(new FileInfo(outputDir.FullName + @"\sample15-1.xlsm"));
         }
 ```
-Remember that the package must be saved with the extention **xlsm**.  
+Remember that the package must be saved with the extension **xlsm**.  
 You can also sign your VBA code with a code signing certificate.  
 Somthing like this...
 ```C#
