@@ -1,14 +1,14 @@
-The sample project is available as a download with each version. No versions are available at Github at this moment, but version 4.1 can be downloaded from [Codeplex](http://epplus.codeplex.com/releases/view/625020).  
-Version 4.5 beta will be available here shortly. You can of course clone this repository to get the latest code [here](/JanKallman/EPPlus/tree/master/SampleApp).
+The sample project will be available for each major version. The current version can be downloaded from [here](/JanKallman/EPPlus/releases/tag/v4.5.1). Some of the sample uses the Adventureworks database(2016 CTP3), but you don't need it to run most of the samples.
+
 The following samples are available:
 ### Sample 1
 Basic sample creating a workbook
 ### Sample 2
 Reads sample 1 again
 ### Sample 3
-Database sample using the Adventureworks database. Uses an old version of the database.
+Database sample using the Adventureworks database. 
 ### Sample 4
-Database sample using the Adventureworks database. Uses an old version of the database.
+Database sample using the Adventureworks database. 
 ### Sample 5
 Reads sample 1 as a template and adds a piechart.
 ### Sample 6
@@ -31,3 +31,5 @@ Shows the LoadFromDatatable and LoadFromCollection methods
 Conditional formatting
 ### Sample 15
 VBA
+### Sample 16
+Sparklines
