@@ -1,4 +1,4 @@
-The sample project will be available for each major version. The current version can be downloaded from [here](/JanKallman/EPPlus/releases/tag/v4.5.1). Some of the sample uses the Adventureworks database(2016 CTP3), but you don't need it to run most of the samples.
+The sample project will be available for each major version. The current version can be downloaded from [here](/JanKallman/EPPlus/releases/tag/v4.5.3). Some of the sample uses the Adventureworks database(2016 CTP3), but you don't need it to run most of the samples.
 
 The following samples are available:
 ### Sample 1
